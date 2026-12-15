@@ -1,12 +1,12 @@
-# Rumo ao Topo
+Rumo ao Topo
 
-## Sobre o jogo
+ Sobre o jogo
 
 **Rumo ao Topo** é um jogo de plataforma 2D desenvolvido na Unity, com temática de escalada em uma montanha.
 
 O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plataformas para alcançar o topo. O jogo possui três fases com progressão de dificuldade.
 
-## Mecânicas
+ Mecânicas
 
 - Movimentação horizontal.
 - Corrida.
@@ -17,7 +17,7 @@ O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plata
 - Sistema de tentativas ilimitadas.
 - Obstáculos e desafios ambientais.
 
-## Controles
+ Controles
 
 / Tecla / Ação /
 
@@ -33,7 +33,7 @@ O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plata
 
 / Teclas de movimento / Controlar a escalada /
 
-## Tecnologias utilizadas
+ Tecnologias utilizadas
 
 - Unity 2D
 - C#
@@ -41,7 +41,7 @@ O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plata
 - Rigidbody2D e Physics2D
 - Sistema de áudio da Unity
 
-## Estrutura do repositório
+ Estrutura do repositório
 
 - `Scripts`: códigos-fonte C# utilizados no jogo.
 - `Animations`: animações utilizadas.
@@ -50,7 +50,7 @@ O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plata
 - `Sons`: efeitos sonoros utilizados no jogo.
 - `TrilhaSonora.zip`: arquivo compactado contendo a trilha sonora principal.
 
-## Como executar
+ Como executar
 
 O jogo executável é disponibilizado separadamente, por meio do arquivo compactado `MeuJogo.zip`.
 
