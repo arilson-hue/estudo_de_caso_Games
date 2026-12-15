@@ -19,12 +19,13 @@ O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plata
 
 ## Controles
 
- Tecla  Ação 
-------
-A / Seta esquerda / Movimentar para a esquerda / D / Seta direita  Movimentar para a direita /
-Shift / Correr 
-Espaço / Pular 
-Teclas de movimento / Controlar a escalada 
+/ Tecla / Ação /
+/---/---/
+/ A / Seta esquerda / Movimentar para a esquerda /
+/ D / Seta direita / Movimentar para a direita /
+/ Shift / Correr /
+/ Espaço / Pular /
+/ Teclas de movimento / Controlar a escalada /
 
 ## Tecnologias utilizadas
 
@@ -34,22 +35,23 @@ Teclas de movimento / Controlar a escalada
 - Rigidbody2D e Physics2D
 - Sistema de áudio da Unity
 
-## Estrutura do projeto
+## Estrutura do repositório
 
-- `Assets/Scripts`: scripts C# utilizados no jogo.
-- `Assets`: sprites, animações, áudios, cenas e demais recursos.
-- `Packages`: pacotes e dependências do projeto.
-- `ProjectSettings`: configurações do projeto Unity.
-- `Prints`: capturas de tela do jogo.
+- `Scripts`: códigos-fonte C# utilizados no jogo.
+- `Animations`: animações utilizadas.
+- `Imagens`: recursos visuais e capturas de tela das fases.
+- `Personagem`: recursos relacionados ao personagem.
+- `Sons`: efeitos sonoros utilizados no jogo.
+- `TrilhaSonora.zip`: arquivo compactado contendo a trilha sonora principal.
 
 ## Como executar
 
-1. Baixe ou clone este repositório.
-2. Abra o Unity Hub.
-3. Selecione a opção para adicionar um projeto existente.
-4. Escolha a pasta do projeto Rumo ao Topo.
-5. Abra o projeto utilizando a versão Unity 6000.0.38f1.
-6. Execute a cena `MenuPrincipal` para iniciar o jogo.
+O jogo executável é disponibilizado separadamente, por meio do arquivo compactado `MeuJogo.zip`.
 
+O repositório contém os códigos-fonte, recursos utilizados no desenvolvimento, capturas de tela e documentação do projeto.
 
-link do video: https://www.youtube.com/watch?v=wlTEdrmgEYI&feature=youtu.be
+Para executar o jogo, extraia o conteúdo de `MeuJogo.zip` e abra o executável.
+
+## Link do video
+
+https://www.youtube.com/watch?v=wlTEdrmgEYI
