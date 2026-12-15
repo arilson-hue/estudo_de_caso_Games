@@ -22,9 +22,13 @@ O objetivo do jogador é superar obstáculos, escalar paredes e atravessar plata
 / Tecla / Ação /
 /---/---/
 / A / Seta esquerda / Movimentar para a esquerda /
+
 / D / Seta direita / Movimentar para a direita /
+
 / Shift / Correr /
+
 / Espaço / Pular /
+
 / Teclas de movimento / Controlar a escalada /
 
 ## Tecnologias utilizadas
